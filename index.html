@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7FD1B9">
+  <meta name="description" content="Pide tu Kit Verano Protegido de Botica Santa Rosa por WhatsApp.">
+  <title>Pide tu Kit Verano Protegido | Botica Santa Rosa</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-mark" aria-hidden="true">+</div>
+      <h1>Botica Santa Rosa</h1>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Este verano, prepárate para disfrutar</p>
+      <h2 id="page-title">Pide tu Kit Verano Protegido</h2>
+      <p>Tu kit ya viene armado. Elige cómo quieres recibirlo y envía tu pedido por WhatsApp.</p>
+    </section>
+
+    <section class="kit-card" aria-labelledby="kit-title">
+      <div class="kit-topline">
+        <span class="kit-tag">KIT LISTO PARA TI</span>
+        <span class="sun-icon" aria-hidden="true">☀</span>
+      </div>
+      <h3 id="kit-title">Kit Verano Protegido</h3>
+      <p class="price" id="kit-price">S/ 79.90</p>
+      <p class="includes-title">¿Qué trae tu kit?</p>
+      <ul class="kit-list" id="kit-contents"></ul>
+      <div class="saving">
+        <strong id="separate-price">Por separado: S/ 86.30</strong>
+        <span id="saving-amount">Ahorras S/ 6.40</span>
+      </div>
+    </section>
+
+    <section class="order-card" aria-labelledby="order-title">
+      <h3 id="order-title">Arma tu pedido</h3>
+
+      <div class="field-group">
+        <label for="quantity">¿Cuántos kits?</label>
+        <input id="quantity" name="quantity" type="number" min="1" max="10" step="1" value="1" inputmode="numeric">
+        <p class="quantity-error" id="quantity-error" role="alert" hidden>Completa este dato</p>
+      </div>
+
+      <fieldset class="field-group delivery-options">
+        <legend>¿Cómo deseas recibirlo?</legend>
+        <label class="radio-card">
+          <input type="radio" name="delivery" value="pickup" checked>
+          <span class="radio-copy"><strong>Recojo en tienda</strong><small>Sin costo de envío</small></span>
+        </label>
+        <label class="radio-card">
+          <input type="radio" name="delivery" value="delivery">
+          <span class="radio-copy"><strong>Delivery</strong><small>Lo llevamos a tu distrito</small></span>
+        </label>
+      </fieldset>
+
+      <div class="field-group district-group" id="district-group" hidden>
+        <label for="district">Selecciona tu distrito</label>
+        <select id="district" name="district">
+          <option value="">Elige un distrito</option>
+          <option value="Santiago de Surco">Santiago de Surco</option>
+          <option value="Barranco">Barranco</option>
+          <option value="Chorrillos">Chorrillos</option>
+          <option value="San Borja">San Borja</option>
+        </select>
+        <p class="field-hint" id="delivery-hint">Selecciona tu distrito para calcular el envío.</p>
+      </div>
+
+      <button class="button button-primary" id="view-order" type="button">Ver mi pedido</button>
+
+      <section class="summary" id="summary" aria-live="polite" hidden>
+        <h4>Resumen de tu pedido</h4>
+        <dl>
+          <div><dt>Cantidad</dt><dd id="summary-quantity">1 kit</dd></div>
+          <div><dt>Subtotal</dt><dd id="summary-subtotal">S/ 79.90</dd></div>
+          <div><dt>Envío</dt><dd id="summary-shipping">S/ 0.00</dd></div>
+          <div class="total-row"><dt>Total</dt><dd id="summary-total">S/ 79.90</dd></div>
+        </dl>
+        <button class="button button-whatsapp" id="whatsapp-order" type="button">
+          <span aria-hidden="true">◉</span> Pedir por WhatsApp
+        </button>
+      </section>
+      <p class="form-message" id="form-message" role="alert"></p>
+    </section>
+
+    <aside class="notice">
+      <strong>Información importante</strong>
+      <p>Precios referenciales. Consulta con nuestro químico farmacéutico. Esta página no reemplaza una consulta médica.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">Botica Santa Rosa · Gracias por confiar en tu botica de barrio.</footer>
+</body>
+</html>
